@@ -1,0 +1,8 @@
+image: gitpod/workspace-full
+
+tasks:
+  - name: Enable Docker
+    init: |
+      sudo service docker start
+      docker version
+      docker info
